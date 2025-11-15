@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 220 25% 97%;
+    --foreground: 220 15% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 20%;
+
+    --primary: 200 95% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 60% 55%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 15% 92%;
+    --muted-foreground: 220 10% 45%;
+
+    --accent: 160 80% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 85% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 35 100% 50%;
+    --warning-foreground: 0 0% 100%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 220 15% 88%;
+    --input: 220 15% 88%;
+    --ring: 200 95% 45%;
+
+    --radius: 1rem;
+
+    --gradient-bg: linear-gradient(135deg, hsl(220, 70%, 95%), hsl(260, 60%, 92%), hsl(200, 70%, 95%));
+    --gradient-card: linear-gradient(135deg, hsla(0, 0%, 100%, 0.9), hsla(0, 0%, 100%, 0.7));
+    --gradient-alert: linear-gradient(135deg, hsl(0, 85%, 60%), hsl(15, 90%, 55%));
+    --gradient-success: linear-gradient(135deg, hsl(142, 76%, 36%), hsl(160, 80%, 45%));
+    
+    --shadow-card: 0 8px 32px hsla(220, 15%, 20%, 0.08);
+    --shadow-card-hover: 0 12px 48px hsla(220, 15%, 20%, 0.12);
+    --shadow-alert: 0 8px 32px hsla(0, 85%, 60%, 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
